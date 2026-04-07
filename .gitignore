@@ -1,0 +1,5 @@
+# Milvus runtime volumes (etcd, minio, milvus DB data)
+volumes/
+
+# Jupyter
+**/.ipynb_checkpoints/
